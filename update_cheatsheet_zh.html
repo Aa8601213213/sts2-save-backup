@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>杀戮尖塔2 官方更新速查手册 v0.115.0</title>
+<style>
+:root{--bg:#0f1117;--card:#181b24;--fg:#d9dce6;--mut:#8a90a2;--ac:#e0a458;--ac2:#6ea8fe}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.8 "Microsoft YaHei",system-ui,sans-serif;display:flex;min-height:100vh}
+nav{position:sticky;top:0;align-self:flex-start;height:100vh;width:250px;padding:20px 14px;background:#0b0d12;border-right:1px solid #232734;overflow:auto;flex:none}
+nav h1{font-size:16px;color:var(--ac);margin:0 0 12px}nav a{display:block;color:var(--fg);text-decoration:none;padding:7px 10px;border-radius:6px;font-size:13.5px}nav a:hover{background:#1c2030;color:var(--ac)}
+#q{width:100%;padding:9px 10px;border-radius:6px;border:1px solid #2b3145;background:#12151d;color:var(--fg);margin-bottom:6px}#cnt{font-size:12px;color:var(--mut);margin-bottom:10px;min-height:16px}
+main{flex:1;max-width:900px;padding:26px 34px 80px}
+header.hero{background:linear-gradient(135deg,#2a1f12,#161a26);border:1px solid #3a2f1d;border-radius:12px;padding:22px 26px;margin-bottom:22px}
+header.hero h1{margin:0 0 6px;font-size:26px;color:var(--ac)}header.hero p{margin:0;color:var(--mut)}
+section{background:var(--card);border:1px solid #232734;border-radius:12px;padding:6px 24px 18px;margin-bottom:18px}
+h2{color:var(--ac);font-size:19px;border-left:4px solid var(--ac);padding-left:10px;margin:18px 0 8px}
+li{margin:6px 0}code{background:#232838;padding:1px 6px;border-radius:4px;color:#f3c98b}
+.big{font-size:16px;background:#2b2216;border:1px solid #5b4423;border-radius:8px;padding:10px 14px}
+.src{font-size:12.5px;color:var(--mut);border-top:1px dashed #2f3447;padding-top:8px}.src a{color:var(--ac2);word-break:break-all}
+.note{background:#14202e;border:1px solid #274466;border-radius:8px;padding:8px 12px;color:#b9d3f2}
+mark{background:#ffd54a;color:#111;border-radius:3px;padding:0 1px}
+@media(max-width:800px){body{display:block}nav{position:static;width:auto;height:auto}main{padding:16px}}
+</style></head><body>
+<nav><h1>目录 / 搜索</h1><input id="q" placeholder="输入关键词实时搜索高亮…" autocomplete="off"><div id="cnt"></div><a href="#warn">须知</a><a href="#v115">v0.115.0 (2026-12-11)</a><a href="#v114">v0.114.0 (2026-11-25)</a><a href="#v1131">v0.113.1 (2026-11-14)</a><a href="#v113">v0.113.0 (2026-11-12)</a><a href="#v111">v0.111.1 (2026-11-17)</a><a href="#cloud">Steam 云坏档为何要本地快照</a></nav>
+<main><header class="hero"><h1>杀戮尖塔2 官方更新速查手册</h1><p>适用 v0.115.0（beta）· 数据来自 Steam 官方公告 · 整理日期 2026-12-18 · 离线可用，更新后请以官方为准</p></header>
+<section id="warn"><h2>须知</h2><p class="big">本手册适用于 <b>v0.115.0（beta 分支，官方公告 2026-12-11）</b>。游戏处于抢先体验，更新频繁，<b>更新后请以官方为准</b>。</p><ul><li>本页只收录能在 Steam 官方公告中查到的条目，每段标注出处与日期；数值一律照官方原文，未收录的请读原文。</li><li>括号内数值为“(升级后)”，箭头表示“旧→新”，与官方写法一致。</li><li>卡牌/角色名保留官方英文，便于游戏内对照。</li><li>非官方整理，仅供参考；不含任何游戏本体。</li></ul></section><section id="v115"><h2>v0.115.0 Beta 补丁 · 2026-12-11</h2><ul><li><b>敌人</b>：Fossil Stalker 削弱——只有伤害到玩家时才获得力量，伤害 Osty / Wuppy 不再触发。</li><li><b>亡灵契约师（Necrobinder）</b>：Fear 重做为技能牌（普通/技能/费用1/“虚无。施加 2(3) 易伤”）；Death March 费用 1→0、伤害 8(9)→4(6)；Sculpting Strike 升级后给手牌中 2 张牌（原为 1 张）附加虚无；Blight Strike 伤害 8(10)→9(11)；Sow 费用 1→2、伤害 8(11)→12(16)。</li><li><b>愚者（Fool）</b>：官方列出十余张卡牌的加强/重做，例如 Locked In 费用 1→0 且带消耗；Harmonic Shield 格挡 4(6)→5(7)；Cho Chorus 费用 3→2、格挡 14(18)→10(14)；Simpleton 费用 2→1；Growth 格挡 8(11)→9(12)；Lullaby 格挡 12(16)→16(20)；Arrow Stab 伤害 13(15)→14(17)；Epic Retrieval 15(20)→16(21)；Timber 20(25)→22(27)；Coda 40(55)→45(60)；Twin Shot 7(10)→8(11)；Blossom Shot 11(14)→14(18)；Trick Shot 12(14)→13(15)；Nail 20(25)→25(30)；Hobbling Shot 削弱 13(14)→12(14)。其余（Show Off、Steady Cadence、Tune、Violent Chord、Yah、Optimism、Dislike You、Ki Verse、Compost、Anguish 等）请以官方原文为准。</li><li><b>界面/体验</b>：Blitz 对局不再发放徽章；Dread 对局在“历史记录”中于锁链图标上显示连胜数；新增 Dread 轮换勾选框的手柄快捷键；Necrobinder 拥有独立的对话气泡颜色；时间线在快速模式下更快。</li><li><b>美术/音频</b>：新增 Aeonglass 首领战背景音乐；补充 3 个纪元（Epoch）插图；更新 Song Bow、Storyteller 遗物美术。</li><li><b>通用修复</b>：Dread 改为通关“每个角色的进阶 10”后解锁（原为进阶 9）；“最快通关/最佳连胜”仅统计标准单人对局（补丁前的总数保留）；修复若干联机不同步/状态分歧、手柄导航、土耳其语等显示问题。</li><li><b>性能</b>：优化键鼠/手柄输入、卡牌文字刷新、敌人与法球拖尾特效；部分特效改为战斗前预加载。</li><li><b>MOD 相关</b>：官方称引入了“缓解 MOD 安全问题的新系统”与新的 MOD 规则（详见 megacrit.com/sts2-mod-rules）；MOD 获得对进度、历史记录、游戏版本、已加载 MOD 与游戏日志的只读访问，新增 ModStorage 等接口；形似路径的 MOD id 被拒绝。</li><li>官方备注：这是节日假期前的最后一个补丁（除非必要热修）。<b>注意：这是 beta 分支补丁。</b></li></ul><p class="src">出处：Steam 官方公告《Beta Patch Notes - v0.115.0》· 发布日期 2026-12-11（UTC）· <a href="https://store.steampowered.com/news/app/2868840/view/1851729137116760">https://store.steampowered.com/news/app/2868840/view/1851729137116760</a></p></section><section id="v114"><h2>v0.114.0 Beta 补丁 · 2026-11-25</h2><ul><li>补丁以 Fool 相关调整为主（官方原话：mostly Fool-centric），含大量重做/增强/削弱与 1 张新牌。</li><li>Hard to Kill 能力改动：只统计生命值损失，不再统计被格挡吸收的伤害。</li><li>无色牌 My Shinies 重做：由“每 20(10) 金币造成 1 点伤害”改为“造成 2(3) 点伤害，每拥有 25 金币额外命中一次”。</li><li>Fool：“What Am I?” 纪元改为解锁 Honing（原为 Quiver）；新增稀有技能牌 Optimism；Growth、Arrow Stab、Florescence、The Shot 等被重做（具体数值见官方原文）。</li></ul><p class="src">出处：Steam 官方公告《Beta Patch Notes - v0.114.0》· 发布日期 2026-11-25（UTC）· <a href="https://store.steampowered.com/news/app/2868840/view/1850460852979409">https://store.steampowered.com/news/app/2868840/view/1850460852979409</a></p></section><section id="v1131"><h2>v0.113.1 Beta 热修 · 2026-11-14</h2><ul><li>小型热修：为若干 Dread 能力补图标（Aeonglass Dominion、Explosive、Insatiable Dominion、Lagavulin Matriarch Dominion、You Are Mine）；箭矢现在插在敌人身体上而非中心。</li><li>修复：时间线在土耳其语下某些 Fool 纪元卡住；查看受损的历史记录不再产生重复副本；繁体中文总是显示复数措辞的问题；多语言翻译更新。</li></ul><p class="src">出处：Steam 官方公告《Beta Hotfix Patch Notes - v0.113.1》· 发布日期 2026-11-14（UTC）· <a href="https://store.steampowered.com/news/app/2868840/view/1849458702684653">https://store.steampowered.com/news/app/2868840/view/1849458702684653</a></p></section><section id="v113"><h2>v0.113.0 Beta 大补丁 · 2026-11-12</h2><ul><li>官方称这是“迄今最大的 beta 补丁”，<b>仅限 beta 分支</b>（主分支只更新到较稳定的 v0.111.0 内容）。</li><li>新角色：<b>The Fool（愚者）</b>——手持弓的音乐家。</li><li>新模式：<b>Blitz</b>（精简混乱的构筑向模式）与 <b>Dread</b>。</li><li>含内容与平衡、界面、美术、音频、修复与性能等分类；完整条目请读官方原文。</li></ul><p class="src">出处：Steam 官方公告《Beta Patch Notes - v0.113.0》· 发布日期 2026-11-12（UTC）· <a href="https://store.steampowered.com/news/app/2868840/view/1849192144184507">https://store.steampowered.com/news/app/2868840/view/1849192144184507</a></p></section><section id="v111"><h2>v0.111.1 第3次大型更新（主分支）· 2026-11-17</h2><ul><li><b>第 3 次大型更新（主分支）</b>，汇总 v0.108.0 – v0.111.0 的全部内容、美术、平衡与修复。</li><li>官方强调：新角色与新模式仍在 beta 分支测试，何时进入主分支未定。</li><li>新增角色形态特效、低血量待机动画、法球被动特效、大量纪元插图；Aeonglass 的动画对全体玩家开放。</li><li>官方切换 beta 的方法：Steam 库中右键《Slay the Spire 2》→ 属性 → Game Versions &amp; Betas → 下拉选择 <code>public-beta</code>。</li></ul><p class="src">出处：Steam 官方公告《Major Update #3 - v0.111.1》· 发布日期 2026-11-17（UTC）· <a href="https://store.steampowered.com/news/app/2868840/view/1849458702691833">https://store.steampowered.com/news/app/2868840/view/1849458702691833</a></p></section><section id="cloud"><h2>Steam 云坏档为何要本地快照防覆盖</h2>
+<p>Steam 云存档会在你退出游戏后自动把本地存档同步到云端，开游戏时再同步回来。这很方便，但它是“<b>最新覆盖旧的</b>”：一旦某次存档被写坏（崩溃、断电、MOD 报错、换分支后版本不兼容），坏的那份也会被同步上去，云端好的那份可能随之被盖掉。</p>
+<p>所以更新游戏、切换 <code>public-beta</code> 分支或装 MOD <b>之前</b>，建议先用包内的备份工具手动留一份“时间点快照”。出事后用快照回滚，不依赖云端。</p>
+<ol>
+<li>先<b>完全退出游戏</b>，再运行备份工具，选 [1] 备份。</li>
+<li>出现坏档：退出游戏，运行工具选 [2]，输入快照编号回滚（回滚前工具会自动再备份一次当前状态，防止选错）。</li>
+<li>如果回滚后又被云端旧/坏档覆盖：可在 Steam 库中右键游戏 → 属性 → 通用，暂时关闭云同步后再进游戏确认。</li>
+</ol>
+<p class="note">存档目录（已联网核实）：<code>%APPDATA%\SlayTheSpire2\steam\&lt;你的SteamID&gt;</code>；Steam 云副本：<code>Steam\userdata\&lt;你的SteamID&gt;\2868840\remote</code>。工具会自动探测并支持手动拖入目录。</p>
+</section></main>
+<script>
+(function(){
+var q=document.getElementById('q'),cnt=document.getElementById('cnt'),m=document.querySelector('main');
+function clear(){m.querySelectorAll('mark').forEach(function(x){var p=x.parentNode;p.replaceChild(document.createTextNode(x.textContent),x);p.normalize();});}
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+q.addEventListener('input',function(){
+ clear();var k=q.value.trim();if(!k){cnt.textContent='';return;}
+ var re=new RegExp(esc(k),'gi'),n=0,w=document.createTreeWalker(m,NodeFilter.SHOW_TEXT,null),nodes=[],t;
+ while(t=w.nextNode()){if(t.parentNode.closest('script,style'))continue;if(re.test(t.nodeValue))nodes.push(t);re.lastIndex=0;}
+ nodes.forEach(function(t){var f=document.createDocumentFragment(),s=t.nodeValue,l=0,r;re.lastIndex=0;
+  while(r=re.exec(s)){f.appendChild(document.createTextNode(s.slice(l,r.index)));var mk=document.createElement('mark');mk.textContent=r[0];f.appendChild(mk);l=r.index+r[0].length;n++;if(r[0].length==0)re.lastIndex++;}
+  f.appendChild(document.createTextNode(s.slice(l)));t.parentNode.replaceChild(f,t);});
+ cnt.textContent=n?('命中 '+n+' 处'):'无结果';
+ var first=m.querySelector('mark');if(first)first.scrollIntoView({block:'center'});
+});
+})();
+</script></body></html>
